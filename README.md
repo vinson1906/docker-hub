@@ -45,7 +45,7 @@ CMD ["node", "index.js"]
 
 Runs the Node.js application when the container starts.
 
-🚫 Step 5 — Create .dockerignore
+Important Create .dockerignore
 
 Create:
 
